@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard Data Siswa</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <h2>Admin Siswa</h2>
+            <ul>
+                <li onclick="showPage('dashboard-ringkasan')">Dashboard</li>
+                <li onclick="showPage('data-siswa')">Data Siswa</li>
+                <li onclick="showPage('tambah-siswa')">Tambah Siswa Baru</li>
+                <li>Pengaturan (Opsional)</li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>Selamat Datang!</h1>
+            </header>
+
+            <div id="content-area">
+                <section id="dashboard-ringkasan" class="page-content active">
+                    <h2>Ringkasan Data</h2>
+                    <div class="stats-card-container">
+                        <div class="stat-card">Total Siswa: <span id="total-siswa">0</span></div>
+                        <div class="stat-card">Siswa Laki-laki: <span id="total-laki">0</span></div>
+                        <div class="stat-card">Siswa Perempuan: <span id="total-perempuan">0</span></div>
+                    </div>
+                </section>
+
+                <section id="data-siswa" class="page-content">
+                    <h2>Daftar Seluruh Siswa</h2>
+                    <table id="tabel-siswa">
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Nama</th>
+                                <th>NISN</th>
+                                <th>Kelas</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                </section>
+
+                <section id="tambah-siswa" class="page-content">
+                    <h2>Tambah Siswa Baru</h2>
+                    <form id="form-siswa">
+                        <label for="nama">Nama Lengkap:</label>
+                        <input type="text" id="nama" required>
+
+                        <label for="nisn">NISN:</label>
+                        <input type="text" id="nisn" required>
+
+                        <label for="kelas">Kelas:</label>
+                        <select id="kelas">
+                            <option value="X pplg 1">X pplg 1</option>
+                            <option value="x pplg 2">X pplg 2</option>
+                            <option value="X pplg 3">X pplg 3</option>
+                        </select>
+
+                        <label for="jenis_kelamin">Jenis Kelamin:</label>
+                        <select id="jenis_kelamin">
+                            <option value="Laki-laki">Laki-laki</option>
+                            <option value="Perempuan">Perempuan</option>
+                        </select>
+                        
+                        <button type="submit">Simpan Data Siswa</button>
+                        
+                    </form>
+                </section>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
